@@ -142,15 +142,6 @@ export default function HeroSection() {
             </p>
           </ScrollReveal>
 
-          <ScrollReveal delay={3.1} className="flex flex-row gap-8 pointer-events-auto">
-            <button className="text-[#363636] text-xs uppercase tracking-widest font-semibold font-mono border-b border-[#bf5c3e] pb-1 hover:text-[#bf5c3e] transition-colors duration-300">
-              Explore Materials →
-            </button>
-            <button className="text-[#363636]/60 text-xs uppercase tracking-widest font-semibold font-mono pb-1 hover:text-[#363636] transition-colors duration-300">
-              Learn More
-            </button>
-          </ScrollReveal>
-
         </div>
       </div>
 
