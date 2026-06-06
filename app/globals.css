@@ -1,0 +1,217 @@
+@import "tailwindcss";
+
+/* ANA Earth-Tone Palette */
+:root {
+  /* Primary Palette */
+  --color-aged-lime: #f5f1e1;
+  --color-deep-umber: #363636;
+
+  /* Secondary Palette */
+  --color-terracotta: #bf5c3e;
+
+  /* Accent/Category Color */
+  --color-oxidized-copper: #7a9d82;
+
+  /* Semantic */
+  --background: var(--color-aged-lime);
+  --foreground: var(--color-deep-umber);
+  --accent: var(--color-terracotta);
+  --highlight: var(--color-oxidized-copper);
+}
+
+/* Remove @theme inline - not needed for Tailwind v4 */
+
+/* Typography Foundation */
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: "Geist Sans", Arial, sans-serif;
+  line-height: 1.6;
+}
+
+#__next {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 600;
+  line-height: 1.3;
+  margin-bottom: 1rem;
+}
+
+h1 {
+  font-size: 3.5rem; /* 56px */
+  letter-spacing: -0.02em;
+}
+
+h2 {
+  font-size: 2.5rem; /* 40px */
+  letter-spacing: -0.015em;
+}
+
+h3 {
+  font-size: 1.875rem; /* 30px */
+  letter-spacing: -0.01em;
+}
+
+h4 {
+  font-size: 1.5rem; /* 24px */
+}
+
+/* Paragraph & text utilities */
+p {
+  margin-bottom: 1rem;
+}
+
+.text-lg {
+  font-size: 1.25rem;
+  line-height: 1.75;
+}
+
+.text-sm {
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+/* Links & interactive */
+a {
+  color: var(--accent);
+  text-decoration: none;
+  transition: color 0.3s, background-color 0.3s, border-color 0.3s;
+}
+
+a:hover {
+  color: var(--foreground);
+  text-decoration: underline;
+}
+
+a:focus-visible {
+  outline: 2px solid var(--highlight);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* Buttons & CTAs */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.75rem 1.5rem;
+  border-radius: 4px;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  border: none;
+}
+
+.btn-primary {
+  background: var(--foreground);
+  color: var(--background);
+}
+
+.btn-primary:hover {
+  background: var(--accent);
+  transform: translateY(-2px);
+}
+
+.btn-secondary {
+  background: transparent;
+  color: var(--foreground);
+  border: 2px solid var(--foreground);
+}
+
+.btn-secondary:hover {
+  background: var(--foreground);
+  color: var(--background);
+}
+
+.btn-accent {
+  background: var(--accent);
+  color: var(--background);
+}
+
+.btn-accent:hover {
+  background: var(--highlight);
+}
+
+/* Sections */
+section {
+  padding: 4rem 2rem;
+}
+
+/* Canvas & 3D containers */
+canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 2.5rem;
+  }
+
+  h2 {
+    font-size: 1.875rem;
+  }
+
+  h3 {
+    font-size: 1.5rem;
+  }
+
+  section {
+    padding: 3rem 1.5rem;
+  }
+}
+
+/* Smooth transitions */
+* {
+  transition: background-color 0.3s, color 0.3s;
+}
+
+/* Utility classes for spacing */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.mx-auto {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.text-center {
+  text-align: center;
+}
+
+/* Subtle background textures (optional) */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: 
+    repeating-linear-gradient(
+      0deg,
+      rgba(0, 0, 0, 0.01) 1px,
+      transparent 1px
+    );
+  background-size: 100% 2px;
+  pointer-events: none;
+  z-index: -1;
+}
